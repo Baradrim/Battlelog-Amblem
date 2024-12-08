@@ -1,7 +1,7 @@
 ## Bir Amblemi Dışa Aktarma
 
-1. [BF4 Battlelog](http://battlelog.battlefield.com/bf4/) hesabınıza giriş yapın.
-2. [Amblemi Özelleştir](http://battlelog.battlefield.com/bf4/emblem/edit/personal) sayfasını ziyaret edin.
+1. [Battlelog](http://battlelog.battlefield.com/bf4/) hesabınıza giriş yapın.
+2. [Amblem Özelleştir](http://battlelog.battlefield.com/bf4/emblem/edit/personal) sayfasını ziyaret edin.
 3. Dışa aktarmak istediğiniz amblemi seçin.
 4. Konsolu açın (Ctrl-Shift-J).
 5. Aşağıdaki kod parçasını konsola girerek ham amblem verilerini panoya kopyalayın:  
@@ -11,8 +11,8 @@
 
 ## Bir Amblemi İçe Aktarma
 
-1. [BF4 Battlelog](http://battlelog.battlefield.com/bf4/) hesabınıza giriş yapın.
-2. [Amblemi Özelleştir](http://battlelog.battlefield.com/bf4/emblem/edit/personal) sayfasını ziyaret edin.
+1. [Battlelog](http://battlelog.battlefield.com/bf4/) hesabınıza giriş yapın.
+2. [Amblem Özelleştir](http://battlelog.battlefield.com/bf4/emblem/edit/personal) sayfasını ziyaret edin.
 3. Yeni, boş bir amblem oluşturmak için "+ EKLE" düğmesine tıklayın.
 4. Konsolu açın (Ctrl-Shift-J).
 5. Daha önce dışa aktardığınız bir amblemin içeriğini konsola yapıştırın ve Enter tuşuna basın. `emblem.emblem.load` ile başlayan ve `;` ile biten tüm veriyi aldığınızdan emin olun. (Şimdi tüm katmanlarıyla birlikte amblemi yüklenmiş olarak görmelisiniz.)
