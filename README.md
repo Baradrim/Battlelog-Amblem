@@ -19,11 +19,6 @@
 6. Konsolu kapatın (Ctrl-Shift-J).
 7. Sağ üst köşedeki "KAYDET VE KULLAN" düğmesine tıklayın.
 
-<details>
-  <summary>Kodu görmek için tıklayın</summary>
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-</details>
-
 ## Notlar
 
 * Premium üyelerin amblemleri için 40 obje sınırı vardır.
