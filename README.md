@@ -1,2 +1,4 @@
+[link burada](http://google.fr "google")
 
-[id]: http://example.com/  "Opsiyonel başlık burada"
+
+[https://battlelog.com/u/baradrim](BaradrimBATTLELOG "Baradrim")
