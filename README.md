@@ -27,6 +27,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ## GÖKTÜRK BAYRAĞI
 <details>
   <summary>Kodu görmek için tıklayın</summary>
+
 emblem.emblem.load({
   "objects": [
     {
