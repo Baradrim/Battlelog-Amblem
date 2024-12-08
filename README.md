@@ -19,6 +19,11 @@
 6. Konsolu kapatın (Ctrl-Shift-J).
 7. Sağ üst köşedeki "KAYDET VE KULLAN" düğmesine tıklayın.
 
+<details>
+  <summary>Kodu görmek için tıklayın</summary>
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+</details>
+
 ## GÖKTÜRK BAYRAĞI
 <details>
   <summary>Kodu görmek için tıklayın</summary>
@@ -891,6 +896,7 @@ emblem.emblem.load({
     }
   ]
 });
+</details>
 
 ## Notlar
 
