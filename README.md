@@ -20,6 +20,8 @@
 7. Sağ üst köşedeki "KAYDET VE KULLAN" düğmesine tıklayın.
 
 ## GÖKTÜRK BAYRAĞI
+<details>
+  <summary>Kodu görmek için tıklayın</summary>
 emblem.emblem.load({
   "objects": [
     {
@@ -544,6 +546,7 @@ emblem.emblem.load({
     }
   ]
 });
+</details>
 
 ## KEBAB SQUAD AMBLEMİ
 emblem.emblem.load({
