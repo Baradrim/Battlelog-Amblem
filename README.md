@@ -897,6 +897,7 @@ emblem.emblem.load({
     }
   ]
 });
+
 </details>
 
 ## Notlar
