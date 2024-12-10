@@ -1,4 +1,4 @@
-## Bir Amblemi Dışa Aktarma
+# Bir Amblemi Dışa Aktarma
 
 1. [Battlelog](http://battlelog.battlefield.com/bf4/) hesabınıza giriş yapın.
 2. [Amblem Özelleştir](http://battlelog.battlefield.com/bf4/emblem/edit/personal) sayfasını ziyaret edin.
