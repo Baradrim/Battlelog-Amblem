@@ -1,4 +1,4 @@
-<p style="color: red;">Bu metin kırmızı görünecek.</p>
+<p style="color: red;"> Bu metin kırmızı görünecek. </p>
 
 ## Bir Amblemi Dışa Aktarma
 
