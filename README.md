@@ -1,3 +1,5 @@
+<p style="color: red;">Bu metin kırmızı görünecek.</p>
+
 ## Bir Amblemi Dışa Aktarma
 
 1. [Battlelog](http://battlelog.battlefield.com/bf4/) hesabınıza giriş yapın.
