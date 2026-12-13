@@ -2812,5 +2812,3 @@ emblem.emblem.load({
 ```
 
 </details>
-
-Keyfini çıkarın!
